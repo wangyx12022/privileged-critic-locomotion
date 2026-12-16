@@ -2,6 +2,8 @@
 
 <sub>Alyssa Wang · Columbia University · ELEN 6885 Final Project · Fall 2026</sub>
 
+[Project report (PDF, including appendices)](docs/report.pdf)
+
 Can extra information available during simulation training help a robot recover from pushes? This project varies the inputs to the PPO critic while keeping the actor's observations and architecture fixed.
 
 ![Unitree G1 training architecture and illustrative MuJoCo push-recovery sequences for PPO and PPO + Foot](assets/overview.png)
